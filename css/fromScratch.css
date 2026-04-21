@@ -1,0 +1,221 @@
+body {
+    background-color:whitesmoke;
+    background-image: linear-gradient(180deg, #f4f1ea 0%, #ffffff 400px);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: black;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ----- Main container: cap width and center ----- */
+.page-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
+
+/* ----- Top navigation: right-aligned links ----- */
+.top-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.75rem;
+    padding: 1rem 0;
+    border-bottom: 2px solid royalblue;
+    margin-bottom: 2.5rem;
+}
+
+.top-nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.top-nav a:hover {
+    color: royalblue;
+}
+
+.top-nav a.active {
+    color: royalblue;
+    border-bottom: 2px solid gold;
+    padding-bottom: 2px;
+}
+
+/* ----- Hero panel (intro block at top) ----- */
+.hero-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.hero-copy .eyebrow {
+    color: black;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0 0 0.5rem;
+    font-size: 0.85rem;
+}
+
+.hero-copy h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 3rem;
+    color:royalblue;
+    margin: 0 0 1rem;
+    line-height: 1.1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ----- Button-style link ----- */
+.button-link {
+    display: inline-block;
+    background-color: royalblue;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    margin-top: 1rem;
+    letter-spacing: 0.04em;
+}
+
+.button-link:hover {
+    background-color: royalblue;
+}
+
+/* ----- Content grid of info cards ----- */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.info-card {
+    background-color: white;
+    border: 1px solid whitesmoke;
+    border-left: 4px solid royalblue;
+    padding: 1.75rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px black;
+}
+
+.info-card h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: royalblue;
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.info-card ol, .info-card ul {
+    padding-left: 1.25rem;
+}
+
+.info-card li {
+    margin-bottom: 0.4rem;
+}
+
+/* ----- Youtube Video Panel ----- */
+.media-panel {
+    background-color: royalblue;
+    color: white;
+    padding: 2.5rem;
+    border-radius: 6px;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.media-text h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    margin-top: 0;
+    color: gold;
+}
+
+.video-frame {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 1.5rem auto 0;
+    border-radius: 4px;
+}
+
+.video-frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ----- Tableau panel ----- */
+.tableau-panel {
+    background-color: white;
+    padding: 2rem;
+    border: 1px solid whitesmoke;
+    border-radius: 6px;
+    margin-bottom: 3rem;
+}
+
+.tableau-panel h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color:royalblue;
+    margin-top: 0;
+}
+
+.tableau-panel h3 {
+    color: grey;
+    font-weight: 400;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.tableau-panel iframe {
+    width: 100%;
+    height: 600px;
+    border: 0;
+    margin-top: 1rem;
+}
+
+/* ----- Back to Top anchor (centered) ----- */
+.back-to-top {
+    text-align: center;
+    font-style: italic;
+    margin: 2rem 0;
+}
+
+.back-to-top a {
+    color: royalblue;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}
+
+/* ----- Responsive: stack hero on small screens ----- */
+@media (max-width: 768px) {
+    .hero-panel {
+        grid-template-columns: 1fr;
+    }
+    .hero-copy h1 {
+        font-size: 2.25rem;
+    }
+    .top-nav {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
